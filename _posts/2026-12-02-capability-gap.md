@@ -41,7 +41,7 @@ When the fixed cost collapses, so does the scale you need to justify it. For a l
 
 Personally, I still write this blog, but now I can try other formats too, despite having no talent for video or animation. [Slopfeld](https://play.betacade.com/g/slopfeld) is a sitcom I make with AI, with its own characters and episodes, and it plays on [Mattflix](https://play.betacade.com/g/mattflix), a streaming service I built for my household. I also built an assistant that runs on my phone, alerts for when a stock bounces, and small tools around my own mail and calendar. None of them would exist as a product. The only test now is whether it brings me joy, because trying something no longer costs much time or money.
 
-Bespoke used to mean rich. Tailored suits, custom software for banks. Now it's for anyone who can describe what they want.
+Bespoke used to mean rich. Tailored suits, custom software on enterprise budgets. Now it's for anyone who can describe what they want.
 
 ## So where's the transformation?
 
