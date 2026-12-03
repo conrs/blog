@@ -8,11 +8,10 @@
     <link rel="icon" type="image/png" href="/assets/images/favicon.png"/>
     <link rel="alternate" type="application/rss+xml" href="{{ site.url }}/feed.xml">
 
-    {% if page.image %}
-      <meta property="og:image" content="https://blog.con.rs/assets/images/{{ page.image }}"/>
-    {% else %}
+    {% comment %}A post's image (its full path) is the seo tag's og:image; other pages fall back to the favicon.{% endcomment %}
+    {% unless page.image %}
       <meta property="og:image" content="https://blog.con.rs/assets/images/favicon.png" />
-    {% endif %}
+    {% endunless %}
     {% seo %}
 
     {% if site.google_analytics %}
