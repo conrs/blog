@@ -19,15 +19,15 @@ Software was hard to write and easy to copy. So for fifty years the winning move
 
 That one fact explains most of what the industry looks like:
 
-- **Building for the median.** No single customer could pay for the code, so you built one product for the middle of the market. People with specific needs weren't served, unless they happened to be enterprises that could pay for custom work.
-- **Winner take all.** Whoever spread the cost widest could charge the least, so markets consolidated and venture money poured in to buy the scale first.
-- **Seats and subscriptions.** You rented a share of someone else's fixed cost, and of the work to keep it running.
+- **Building for the median**: No single customer could pay for the code, so you built one product for the middle of the market. People with specific needs weren't served, unless they happened to be enterprises that could pay for custom work.
+- **Winner take all**: Whoever spread the cost widest could charge the least, so markets consolidated and venture money poured in to buy the scale first.
+- **Seats and subscriptions**: You rented a share of someone else's fixed cost, and of the work to keep it running.
 
 Then the internal rules, the ones every software org runs on:
 
 - **Roadmaps and ticket queues** exist to ration engineering time, because engineering time was the scarce thing.
 - **"Buy, don't build"** was good advice because building was slow and risky, and engineering time was scarce.
-- **Protecting engineers' focus.** Sprints, batched requests, meeting-free days and PMs who stand between engineers and everyone else exist because writing code took long stretches of uninterrupted thought (Paul Graham's ["maker's schedule"](https://paulgraham.com/makersschedule.html)). When an agent does most of the typing, an engineer can be interrupted and pick the thread back up, and the rest of the company no longer has to work around them.
+- **Protecting engineers' focus**: Sprints, batched requests, meeting-free days and PMs who stand between engineers and everyone else exist because writing code took long stretches of uninterrupted thought (Paul Graham's ["maker's schedule"](https://paulgraham.com/makersschedule.html)). When an agent does most of the typing, an engineer can be interrupted and pick the thread back up, and the rest of the company no longer has to work around them.
 
 All of them assume writing software is slow and expensive.
 
@@ -57,10 +57,10 @@ The review queue is the obvious example. Code review was built for a world where
 
 Goldratt's next question is which rules to use now. In Theory of Constraints terms, removing one bottleneck exposes the next, so each old rule gets replaced by one built around what's hard now:
 
-- **Ration engineering time → ration attention.** The roadmap and the ticket queue kept engineers busy on the right things. Now the scarce thing is whoever has to read, decide and approve. Usually that's the person who was already the busiest.
-- **Write the spec, then build → build, then learn.** A working version is now cheaper than a spec. Make three and see which one people use. Cheap code makes bad ideas cheap too, so taste matters more, not less.
-- **Review every line → check it works for people.** You can ship ten versions in a week. Whether anyone likes them takes real users and real feedback, not a longer review queue.
-- **Buy, don't build → build what fits, share what must be shared.** When everyone builds their own tool, the hard part is getting them to work together: whose version wins, where the data lives, who decides. The old shared product hid that coordination problem.
+- **Ration engineering time → ration attention**: The roadmap and the ticket queue kept engineers busy on the right things. Now the scarce thing is whoever has to read, decide and approve. Usually that's the person who was already the busiest.
+- **Write the spec, then build → build, then learn**: A working version is now cheaper than a spec. Make three and see which one people use. Cheap code makes bad ideas cheap too, so taste matters more, not less.
+- **Review every line → check it works for people**: You can ship ten versions in a week. Whether anyone likes them takes real users and real feedback, not a longer review queue.
+- **Buy, don't build → build what fits, share what must be shared**: When everyone builds their own tool, the hard part is getting them to work together: whose version wins, where the data lives, who decides. The old shared product hid that coordination problem.
 
 ## What we still need them for
 
