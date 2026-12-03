@@ -19,7 +19,7 @@ Software was hard to write and easy to copy. So for fifty years the winning move
 
 That one fact explains most of what the industry looks like:
 
-- **Build for the median.** No single customer could pay for the code, so you build one product for the middle of the market. People with specific needs are not addressed.
+- **Build for the median.** No single customer could pay for the code, so you build one product for the middle of the market. People with specific needs are not addressed, unless they happen to be enterprises that can pay for custom work.
 - **Winner take all.** Whoever spreads the fixed cost widest can charge the least, so markets consolidate and venture money pours in to buy the scale first.
 - **Seats and subscriptions.** You're renting a share of someone else's fixed cost.
 
