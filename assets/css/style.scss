@@ -79,3 +79,8 @@ div.little-square {
 .language-plaintext pre {
   color: white;
 }
+
+/* Bold in Monaco barely shows (it has no bold weight): give it the theme green, like headings. */
+strong, b {
+  color: $conifer;
+}
