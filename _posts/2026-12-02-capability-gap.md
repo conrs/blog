@@ -74,8 +74,6 @@ That's the bet I'm making with Betacade. When anyone can make a game, finding ou
 
 ## Your rules
 
-The software industry isn't ending. But the reason most of it exists is gone.
+The software industry isn't ending. But the reason it took off is gone.
 
-So ask Goldratt's question of your own team: what limitation did AI just remove, and which of our rules only existed because of it?
-
-Then stop following those.
+So ask Goldratt's question of your own team: what limitation did AI just remove, and which of your rules only existed because of it?
