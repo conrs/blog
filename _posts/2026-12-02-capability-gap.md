@@ -29,7 +29,7 @@ Then the internal rules, the ones every software org runs on:
 - **"Buy, don't build"** was good advice because building was slow and risky, and engineering time was scarce.
 - **Protecting engineers' focus**: Sprints, batched requests, meeting-free days and PMs who stand between engineers and everyone else exist because writing code took long stretches of uninterrupted thought (Paul Graham's ["maker's schedule"](https://paulgraham.com/makersschedule.html)). When an agent does most of the typing, an engineer can be interrupted and pick the thread back up, and the rest of the company no longer has to work around them.
 
-All of them assume writing software is slow and expensive.
+All of these rules assume writing software is slow and expensive.
 
 ## Now
 
