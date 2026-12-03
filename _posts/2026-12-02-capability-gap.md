@@ -15,7 +15,7 @@ Now the computer understands us. So why do we still need them?
 
 ## Then
 
-Software had a huge fixed cost, writing it, and a marginal cost close to zero, copying it. So for fifty years the winning move was to spread that fixed cost over as many people as possible.
+Software was hard to write and easy to copy. So for fifty years the winning move was to spread the cost of writing it over as many people as possible.
 
 That one fact explains most of what the industry looks like:
 
