@@ -48,5 +48,11 @@
         {{ content }}
       </section>
     </div>
+    <script>
+      // Links to other sites open in a new tab, so readers keep their place here.
+      document.querySelectorAll('a[href^="http"]').forEach(function (a) {
+        if (a.host !== location.host) { a.target = "_blank"; a.rel = "noopener"; }
+      });
+    </script>
   </body>
 </html>
