@@ -21,7 +21,7 @@ That one fact explains most of what the industry looks like:
 
 - **Building for the median.** No single customer could pay for the code, so you built one product for the middle of the market. People with specific needs weren't served, unless they happened to be enterprises that could pay for custom work.
 - **Winner take all.** Whoever spread the cost widest could charge the least, so markets consolidated and venture money poured in to buy the scale first.
-- **Seats and subscriptions.** You rented a share of someone else's cost of writing it.
+- **Seats and subscriptions.** You rented a share of someone else's fixed cost, and of the work to keep it running.
 
 Then the internal rules, the ones every software org runs on:
 
