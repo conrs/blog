@@ -35,9 +35,9 @@ All of these rules assume writing software is slow and expensive.
 
 The fixed cost of writing software has collapsed, and you don't have to take my word for it.
 
-Base44 was built by one founder with $10,000 to $20,000 of his own money, mostly on model API bills. Wix bought it for $80 million in cash six months later ([TechCrunch](https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/)). Pieter Levels built a browser flight simulator with AI tools and it hit $1 million in annual revenue in 17 days ([levels.io](https://levels.io/fly-pieter-com-vibecoded-flight-simulator)). Garry Tan said that for about a quarter of Y Combinator's Winter 2025 batch, 95% of the code was written by AI ([CNBC](https://cnbc.com/amp/2025/03/15/y-combinator-startups-are-fastest-growing-in-fund-history-because-of-ai.html)). Inside companies, Warp [says](https://www.youtube.com/watch?v=LL0YmIyBKSU) its cost per merged pull request fell from about $80 to $15 to $20.
+Base44 was built by one founder with $10,000 to $20,000 of his own money, mostly on model API bills. Wix bought it for $80 million in cash six months later ([TechCrunch](https://techcrunch.com/2025/06/18/6-month-old-solo-owned-vibe-coder-base44-sells-to-wix-for-80m-cash/)). <del class="edit" title="Removed Dec 7, 2026">Pieter Levels built a browser flight simulator with AI tools and it hit $1 million in annual revenue in 17 days ([levels.io](https://levels.io/fly-pieter-com-vibecoded-flight-simulator)).</del> Garry Tan said that for about a quarter of Y Combinator's Winter 2025 batch, 95% of the code was written by AI ([CNBC](https://cnbc.com/amp/2025/03/15/y-combinator-startups-are-fastest-growing-in-fund-history-because-of-ai.html)). Inside companies, Warp [says](https://www.youtube.com/watch?v=LL0YmIyBKSU) its cost per merged pull request fell from about $80 to $15 to $20.
 
-When the fixed cost collapses, so does the scale you need to justify it. For a lot of software, that scale is now one person, and one person doesn't need most of what makes software hard: concurrency, huge amounts of data, and edge cases across millions of users. Kevin Roose, who doesn't code, [built himself an app](https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html) to suggest what to pack in his kid's lunch. The Verge calls it [the personal software revolution](https://www.theverge.com/tech/928905/vibe-code-personal-software-revolution). Robin Sloan wrote that [an app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/) back in 2020, but he had to be a programmer to cook. Now you don't.
+When the fixed cost collapses, so does the scale you need to justify it. For a lot of software, that scale is now one person, and one person doesn't need most of what makes software hard: concurrency, huge amounts of data, and edge cases across millions of users. Kevin Roose, who doesn't code, [built himself an app](https://www.nytimes.com/2025/02/27/technology/personaltech/vibecoding-ai-software-programming.html) to suggest what to pack in his kid's lunch. <ins class="edit" title="Added Dec 7, 2026">A class of fifth graders [vibe coded a working Braille tool](https://www.geekwire.com/2026/these-fifth-graders-vibe-coded-a-real-world-braille-tool-and-wowed-their-microsoft-teacher/).</ins> The Verge calls it [the personal software revolution](https://www.theverge.com/tech/928905/vibe-code-personal-software-revolution). Robin Sloan wrote that [an app can be a home-cooked meal](https://www.robinsloan.com/notes/home-cooked-app/) back in 2020, but he had to be a programmer to cook. Now you don't.
 
 Personally, I still write this blog, but now I can try other formats too, despite having no talent for video or animation. [Slopfeld](https://play.betacade.com/g/slopfeld) is a sitcom I make with AI, with its own characters and episodes, and it plays on [Mattflix](https://play.betacade.com/g/mattflix), a streaming service I built for my household. I also built an assistant that runs on my phone, alerts for when a stock bounces, and small tools around my own mail and calendar. None of them would exist as a product. The only test now is whether it brings me joy, because trying something no longer costs much time or money.
 
@@ -77,3 +77,16 @@ That's the bet I'm making with Betacade. When anyone can make a game, finding ou
 The software industry isn't ending. But the reason it took off is gone.
 
 So ask Goldratt's question of your own team: what limitation did AI just remove, and which of your rules only existed because of it?
+
+<div class="update" id="edits" markdown="1">
+*Update, Dec 7, 2026: An earlier version said Pieter Levels' flight simulator hit "$1 million in annual revenue in 17 days." That was a launch spike annualized into a yearly figure, and it has since faded, so it didn't support the point. Thanks to the Hacker News commenters who called it out. I've removed it and added a better example.*
+
+<p><a class="show" href="#edits">Show the edits in the post</a><a class="hide" href="#edits-hidden">Hide the edits</a></p>
+
+<details class="history">
+<summary>Edit history</summary>
+<p><strong>Dec 7, 2026</strong>, in "Now":</p>
+<p class="diff"><del>- Pieter Levels built a browser flight simulator with AI tools and it hit $1 million in annual revenue in 17 days (<a href="https://levels.io/fly-pieter-com-vibecoded-flight-simulator">levels.io</a>).</del></p>
+<p class="diff"><ins>+ A class of fifth graders <a href="https://www.geekwire.com/2026/these-fifth-graders-vibe-coded-a-real-world-braille-tool-and-wowed-their-microsoft-teacher/">vibe coded a working Braille tool</a>.</ins></p>
+</details>
+</div>

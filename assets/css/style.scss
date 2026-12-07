@@ -84,3 +84,20 @@ div.little-square {
 strong, b {
   color: $conifer;
 }
+
+/* Post edits: the update note's link (#edits) shows what was removed (struck through) and marks what was added.
+   CSS only (:target + :has), so the state lives in the URL: it survives a reload and can be linked to. */
+del.edit { display: none; }
+body:has(#edits:target) del.edit { display: inline; color: #e06c75; }
+ins.edit { text-decoration: none; }
+body:has(#edits:target) ins.edit { background: rgba(181, 230, 29, 0.15); text-decoration: underline; }
+body:has(#edits:target) .edit::before { font-size: 0.8em; opacity: 0.8; }
+body:has(#edits:target) del.edit::before { content: "[removed Dec 7] "; }
+body:has(#edits:target) ins.edit::before { content: "[added Dec 7] "; }
+.update { border-left: 2px solid $conifer; padding-left: 1em; margin-top: 2em; }
+.update .hide, #edits:target .show { display: none; }
+#edits:target .hide { display: inline; }
+.history summary { cursor: pointer; }
+.history .diff { font-family: monospace; padding: 4px 8px; margin: 4px 0; }
+.history del { color: #e06c75; background: rgba(224, 108, 117, 0.1); display: block; }
+.history ins { text-decoration: none; background: rgba(181, 230, 29, 0.12); display: block; }
