@@ -80,6 +80,8 @@ So ask Goldratt's question of your own team: what limitation did AI just remove,
 
 **Discussion:** [Hacker News](https://news.ycombinator.com/item?id=50750056)
 
+**Also featured in:** [TLDR IT](https://tldr.tech/it/2026-12-04) and [Ace of Spades HQ's Daily Tech News](http://ace.mu.nu/archives/422456.php)
+
 <div class="update" id="edits" markdown="1">
 *Update, Dec 7, 2026: An earlier version said Pieter Levels' flight simulator hit "$1 million in annual revenue in 17 days." That was a launch spike annualized into a yearly figure, and it has since faded, so it didn't support the point. Thanks to the [Hacker News commenters](https://news.ycombinator.com/item?id=50750056) who called it out. I've removed it and added a better example.*
 
